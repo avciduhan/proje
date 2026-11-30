@@ -1,1 +1,2 @@
-bu txt sorun cozer.
+bu txt sorun cozmeye çalıştı başaramadı.
+fakat şuanda sorun çözmesi için ona eklemeler yapıyorum.
